@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthcare, connected around you | HealthBridge</title>
+  <meta name="description"
+    content="Find trusted doctors, book appointment slots, and discover free community health camps in one place with HealthBridge." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("healthbridge_theme_v1") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+</head>
+
+<body>
+  <div id="hb-app"></div>
+  <div id="hb-modal-root"></div>
+  <div id="hb-toast-wrap" class="hb-toast-wrap" aria-live="polite"></div>
+  <button id="hb-scroll-top" class="hb-scroll-top" type="button" aria-label="Scroll back to top" title="Scroll to top">
+    <i data-lucide="arrow-up" style="width:18px;height:18px;"></i>
+  </button>
+
+  <div id="hb-page-loader" class="hb-page-loader" aria-hidden="true" role="status" aria-live="polite">
+    <div class="hb-loader-card">
+      <div class="hb-stetho-stage" aria-hidden="true">
+        <span class="hb-stetho-halo"></span>
+        <span class="hb-stetho-halo hb-stetho-halo-2"></span>
+        <svg class="hb-stetho-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Binaural earpieces & Y-tube -->
+          <path class="hb-stetho-tube" d="M36 22C31 22 28 25 28 30V43C28 57 38 66 51 66C64 66 74 57 74 43V30C74 25 71 22 66 22" stroke="currentColor" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="38" cy="22" r="3.8" fill="currentColor"/>
+          <circle cx="64" cy="22" r="3.8" fill="currentColor"/>
+          <!-- Flexible tubing down to chestpiece -->
+          <path class="hb-stetho-cord" d="M51 66V79C51 92 61 100 74 100C87 100 94 91 94 79V67" stroke="currentColor" stroke-width="5.2" stroke-linecap="round"/>
+          <!-- Acoustic chestpiece / diaphragm -->
+          <circle class="hb-stetho-bell-ring" cx="94" cy="57" r="14" stroke="var(--primary)" stroke-width="2.5" opacity="0.45"/>
+          <circle class="hb-stetho-bell" cx="94" cy="57" r="10.5" fill="var(--card)" stroke="currentColor" stroke-width="4.2"/>
+          <circle cx="94" cy="57" r="4" fill="var(--primary)"/>
+        </svg>
+      </div>
+      <div class="hb-ekg-wrap" aria-hidden="true">
+        <svg class="hb-ekg-svg" viewBox="0 0 160 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="hb-ekg-track" d="M2 15H46L54 15L60 6L67 24L75 3L82 21L87 15H158" stroke="var(--border)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="hb-ekg-pulse" d="M2 15H46L54 15L60 6L67 24L75 3L82 21L87 15H158" stroke="var(--primary)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="hb-loader-label">
+        <span>Loading HealthBridge</span>
+        <span class="hb-loader-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/store.js"></script>
+  <script src="assets/ui.js"></script>
+  <script src="assets/pages-public.js"></script>
+  <script src="assets/pages-ws-a.js"></script>
+  <script src="assets/pages-ws-b.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+
+</html>
